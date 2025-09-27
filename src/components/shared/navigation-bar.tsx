@@ -1,15 +1,17 @@
 import { Heart, ShoppingBag } from "lucide-react"
+import Link from "next/link"
 import SearchBar from "./search-bar"
+
 
 const NavigationBar = () => {
   return (
     <nav className="flex items-center justify-between h-16 px-6 bg-white border-b border-gray-100 my-4 rounded-full max-w-7xl mx-auto border-2 shadow-lg">
       {/* Left section - Brand and Search */}
       <div className="flex items-center gap-6">
-        <div className="flex items-center gap-2">
+        <Link href="/" className="flex items-center gap-2" >
           <span className="font-bold text-2xl text-black">N</span>
           <span className="font-normal text-lg text-black">nitec.</span>
-        </div>
+        </Link>
         <SearchBar />
       </div>
 
