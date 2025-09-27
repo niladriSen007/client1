@@ -1,6 +1,7 @@
 import { Heart, ShoppingBag } from "lucide-react"
 import Link from "next/link"
 import SearchBar from "./search-bar"
+import { redirect } from "next/navigation"
 
 
 const NavigationBar = () => {
@@ -18,7 +19,7 @@ const NavigationBar = () => {
       {/* Right section - User Profile */}
       <div className="flex items-center gap-4">
         <button className="p-2 hover:bg-gray-50 rounded-full transition-colors">
-          <ShoppingBag className="h-5 w-5 text-gray-700" />
+          <Link href="/cart"><ShoppingBag  className="h-5 w-5 text-gray-700" /></Link>
         </button>
         <button className="p-2 hover:bg-gray-50 rounded-full transition-colors">
           <Heart className="h-5 w-5 text-gray-700" />

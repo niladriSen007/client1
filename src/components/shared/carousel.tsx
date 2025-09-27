@@ -12,33 +12,7 @@ import {
 } from "lucide-react";
 import { Button } from "../ui/button";
 import { redirect } from "next/navigation";
-
-const images = [
-  {
-    id: 1,
-    src: "/products/headphones.png",
-    alt: "image 1",
-    title: "Music Is Love",
-    desc: "Clear Sound",
-    summary: "Making your music experience better"
-  },
-  {
-    id: 2,
-    src: "/products/6g.png",
-    alt: "image 2",
-    title: "Sneaker is Life",
-    desc: "Built for Comfort",
-    summary: "Your feet deserve the best"
-  },
-  {
-    id: 3,
-    src: "/products/5o.png",
-    alt: "image 3",
-    title: "Hoodie Lover",
-    desc: "Crafted for Comfort",
-    summary: "Your upper body deserves the best"
-  },
-]
+import { images } from "@/lib/constant";
 
 const Carousel = () => {
 
